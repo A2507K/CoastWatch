@@ -18,7 +18,7 @@ import {
 
 import "./Profile.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 const AUTH_URL = `${API_URL}/auth`;
 const REPORT_URL = `${API_URL}/reports`;
 

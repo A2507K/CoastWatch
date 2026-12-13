@@ -48,7 +48,7 @@ import AdminPanel from "./pages/AdminPanel";
 import ReportDetails from "./pages/ReportDetails";
 import CoastalMap from "./pages/CoastalMap";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 
 const navigation = [
   { label: "Overview", path: "/", icon: Activity },
