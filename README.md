@@ -1,88 +1,104 @@
-# CoastWatch 🌊
+# 🌊 CoastWatch
 ### Coastal Community Erosion & Sea Level Change Reporting Portal
 
-CoastWatch is a community-driven coastal monitoring platform that allows people to report coastal environmental changes, explore observation locations, and monitor coastal conditions.
+**CoastWatch** is a full-stack coastal environmental monitoring and community reporting platform developed as part of the Unified Mentor Internship.
 
-The platform helps document coastal erosion, flooding, shoreline changes, high waves, and other environmental observations through community contributions.
+It enables citizens to report coastal erosion, flooding, shoreline changes, high waves and other environmental observations. Users can upload photographs, record geographical locations, explore community reports and track their contributions.
 
-## 🌍 Project Overview
+Administrators can review reports, verify observations and manage platform users.
 
-CoastWatch provides a centralized platform for:
-- Reporting coastal environmental observations.
-- Uploading photographs and videos as evidence.
-- Recording geographical locations.
-- Exploring community observations on an interactive map.
-- Tracking report verification status.
-- Monitoring coastal reporting activity through analytics.
-- Managing reports and users through an administrator dashboard.
+---
+
+## 🌍 Live Application
+
+**Live Website:** https://coast-watch-peach.vercel.app/
+
+**GitHub Repository:** https://github.com/A2507K/CoastWatch
+
+---
 
 ## ✨ Key Features
 
 ### 1. Dashboard
-- Community report statistics.
+- Coastal monitoring statistics.
+- Total community observations.
 - Monitored coastal locations.
 - Verified report statistics.
-- High and critical risk observations.
-- Recent community reports.
+- High-risk observations.
 - Reporting activity analytics.
 
 ### 2. Coastal Explorer
 - Interactive geographical map.
-- Community observation markers.
-- Location-based coastal monitoring.
+- Coastal observation markers.
+- Location-based monitoring.
 - Report severity indicators.
 
 ### 3. Community Observations
-- Browse submitted observations.
-- Search reports and locations.
+- Browse community-submitted reports.
+- Search observations and locations.
 - Filter by category and severity.
-- View detailed observation information.
+- View detailed report information.
 - Read and submit comments.
 
 ### 4. Submit Observation
-- Submit coastal observations.
-- Select observation categories and severity.
+- Submit coastal environmental observations.
+- Select observation category and severity.
 - Add descriptions and location details.
-- Upload photographs and videos.
-- Use current location when available.
+- Upload supporting images.
+- Use current geographical location when available.
 
-### 5. User Profile
+### 5. User Authentication
+- User registration and login.
+- Secure password hashing.
+- JWT-based authentication.
+- Role-based access control.
+
+### 6. User Profile
 - View and edit profile information.
 - Track submitted observations.
-- Monitor pending, verified, and rejected reports.
 - View contribution history.
+- Monitor report verification status.
 
-### 6. Administrator Dashboard
+### 7. Administrator Dashboard
 - View platform statistics.
-- Manage community observations.
-- Verify or reject reports.
-- Delete reports.
-- View registered users and account roles.
+- Manage registered users.
+- Review community observations.
+- Approve or reject reports.
+- Delete reports when necessary.
+
+### 8. Responsive Design
+- Desktop-friendly interface.
+- Mobile-responsive layouts.
+- Responsive navigation and application pages.
+
+---
 
 ## 🛠️ Technology Stack
 
-**Frontend**
-- React.js
-- Vite
-- React Router
-- Axios
-- Lucide React
-- Leaflet
-- React Leaflet
-- Recharts
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Routing | React Router |
+| Styling | CSS |
+| Icons | Lucide React |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas |
+| ODM | Mongoose |
+| Authentication | JSON Web Tokens, bcryptjs |
+| API Requests | Axios |
+| Maps | Leaflet, React Leaflet |
+| Charts | Recharts |
+| File Uploads | Multer |
+| Image Storage | Cloudinary |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
+| Version Control | Git, GitHub |
 
-**Backend**
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JSON Web Tokens
-- Bcrypt.js
-- Multer
-- Cloudinary
+---
 
 ## 🏗️ Project Structure
 
+```text
 CoastWatch/
 │
 ├── backend/
@@ -106,76 +122,163 @@ CoastWatch/
 │
 ├── index.html
 ├── package.json
+├── vercel.json
 └── README.md
+```
+
+---
 
 ## 🚀 Installation and Setup
 
 ### Prerequisites
+
+Install the following before running the project:
+
 - Node.js
 - npm
-- MongoDB database
-- Cloudinary account for media uploads
+- MongoDB Atlas account
+- Cloudinary account
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
+```bash
 git clone https://github.com/A2507K/CoastWatch.git
-
-### 2. Open the project folder
-
 cd CoastWatch
+```
 
-### 3. Install frontend dependencies
+### 2. Install Frontend Dependencies
 
+From the project root directory:
+
+```bash
 npm install
+```
 
-### 4. Install backend dependencies
+### 3. Install Backend Dependencies
 
+```bash
 cd backend
 npm install
+```
 
-### 5. Configure environment variables
+### 4. Configure Environment Variables
 
-Create a `.env` file inside the `backend` folder and configure the MongoDB, authentication, server, and Cloudinary settings required by the application.
+Create a `.env` file inside the `backend` directory.
 
-Do not upload private credentials or secret keys to GitHub.
+Configure the following variables:
 
-### 6. Start the backend
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secure_jwt_secret
 
+CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
+CLOUDINARY_API_KEY=your_cloudinary_api_key
+CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+```
+
+Replace the example values with your own credentials.
+
+**Important:** Never upload `.env` files, database credentials, API keys or secret tokens to GitHub.
+
+### 5. Start the Backend
+
+Open a terminal inside the `backend` directory:
+
+```bash
 npm run dev
+```
 
-### 7. Start the frontend
+The backend normally runs at:
+
+```text
+http://localhost:5000
+```
+
+### 6. Start the Frontend
 
 Open another terminal in the project root:
 
+```bash
 npm run dev
+```
 
-The frontend will normally run at:
+The frontend normally runs at:
 
-`http://localhost:5173`
+```text
+http://localhost:5173
+```
 
-The backend will normally run at:
-
-`http://localhost:5000`
-
-## 🎯 Project Objective
-
-The main objective of CoastWatch is to encourage community participation in coastal environmental monitoring by providing an accessible digital platform for reporting, visualizing, and tracking coastal changes.
-
-## 🔮 Future Enhancements
-
-- Integration with satellite imagery.
-- Real-time environmental data integration.
-- Advanced coastal erosion analysis.
-- Improved geographical monitoring.
-- Automated environmental risk alerts.
-
-## 👨‍💻 Project Information
-
-**Project Name:** CoastWatch  
-**Project Title:** Coastal Community Erosion & Sea Level Change Reporting Portal  
-**Project Repository:** https://github.com/A2507K/CoastWatch  
-**Project Program:** Unified Mentor Internship
+The frontend uses the local backend URL by default. For production, configure `VITE_API_URL` with your deployed backend API URL.
 
 ---
 
-Together we monitor our changing coastlines. 🌊
+## ☁️ Deployment
+
+CoastWatch is deployed using the following services:
+
+| Component | Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
+| Image Storage | Cloudinary |
+| Source Code | GitHub |
+
+### Production URLs
+
+**Frontend:**
+https://coast-watch-peach.vercel.app/
+
+**Backend:**
+https://coastwatch-backend.onrender.com
+
+---
+
+## 🗄️ Database
+
+CoastWatch uses MongoDB Atlas to store application data, including:
+
+- User accounts and profile information.
+- Coastal observation reports.
+- Report descriptions and locations.
+- Report verification status.
+- Community comments.
+
+Cloudinary is used to store uploaded observation images.
+
+---
+
+## 🎯 Project Objective
+
+The main objective of CoastWatch is to encourage community participation in coastal environmental monitoring.
+
+The platform provides an accessible digital system for reporting, visualizing and tracking coastal changes, helping communities document environmental observations and supporting better coastal awareness.
+
+---
+
+## 🔮 Future Enhancements
+
+- Integration with live satellite imagery.
+- Sea-level monitoring data integration.
+- Advanced coastal erosion analytics.
+- Automated environmental risk alerts.
+- Real-time environmental monitoring.
+- Expanded geographical coverage.
+
+---
+
+## 👨‍💻 Project Information
+
+| Field | Details |
+|---|---|
+| Project Name | CoastWatch |
+| Project Title | Coastal Community Erosion & Sea Level Change Reporting Portal |
+| Project Domain | Coastal Environmental Monitoring |
+| Project Type | Full-Stack Web Application |
+| Program | Unified Mentor Internship |
+| Repository | A2507K/CoastWatch |
+
+---
+
+**Together, we monitor our changing coastlines. 🌊**
